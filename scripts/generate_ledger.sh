@@ -3,7 +3,7 @@
 target_dir="${1:-batches}"
 
 maintainer_id="241008572"
-high_value_limit=750
+high_value_limit=600
 
 # Validate target directory
 if [[ ! -d "$target_dir" ]]; then
